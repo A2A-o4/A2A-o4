@@ -43,7 +43,7 @@ that make them usable. I'm especially interested in reinforcement learning, NLP 
 
 ###  Languages
 
-Arabic (native) · French (fluent) · English (fluent)
+Arabic  · French  · English 
 
 ---
 
